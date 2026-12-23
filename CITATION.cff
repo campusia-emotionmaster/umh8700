@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "umh8700: interactive labs for value assessment and market access (EMOTION Erasmus Mundus Master)"
+version: "1.0.0"
+date-released: "2026-12-23"
+doi: "10.5281/zenodo.25575664"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25575664"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25575665"
+    description: "Version 1.0.0"
+license: MIT
+url: "https://campusia-emotionmaster.github.io/umh8700/"
+repository-code: "https://github.com/campusia-emotionmaster/umh8700"
+authors:
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+  - family-names: "Jommi"
+    given-names: "Claudio"
+    affiliation: "Università del Piemonte Orientale"
+    orcid: "https://orcid.org/0000-0002-2862-2990"
+keywords:
+  - health technology assessment
+  - economic evaluation
+  - cost-effectiveness
+  - market access
+  - pricing and reimbursement
+  - budget impact
+  - R&D investment
+  - skin care
+  - virtual laboratory
+  - adaptive learning
+  - AI tutor
+  - EMOTION Erasmus Mundus
